@@ -1,0 +1,22 @@
+.hero-headline{
+   font-size: 80px;
+}
+.sneaker-img{
+   height: 400px;
+}
+
+.img-card-top{
+   width: 100%;
+   max-height: 250px;
+   object-fit: cover;
+}
+
+.img-wrapper {
+   overflow: hidden;
+   max-height: 250px;
+}
+
+.img-card-top:hover {
+   transform: scale(1.2);
+   transition: transform 0.3s ease in ease-in-out;
+}
